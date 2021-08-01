@@ -6,8 +6,6 @@ Where your blog posts go.
 Each file will automatically generate its own page according to its filename.
 Name your post files in the format `YYYY-MM-DD-your-post-title.md`, and pages will be generated at urls in the format `yoursite.com/YYYY/MM/DD/your-post-title`.
 
-You can also list all of your blog posts in one spot with the [[list component| Components#list]].
-
 _Example:_
 
 ```markdown
