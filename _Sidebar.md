@@ -1,4 +1,4 @@
-[🏠 Docs Home](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/wiki/)
+[🏠 Wiki Home](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/wiki/)
 
 [▶️ Get Started](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/wiki/Getting-started)
 
