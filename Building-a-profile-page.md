@@ -6,7 +6,7 @@ Where your team member bios go.
 Each file will automatically generate its own page according to its filename.
 For example, a file with the name `tim-member.md` will generate a page at `yoursite.com/members/tim-member`.
 
-You can also list all of your team members in one spot with the [[list component| Components#list]].
+
 
 _Example:_
 
@@ -41,9 +41,8 @@ Url to a portrait photo of the team member.
 
 **`role`**
 
-Team member's general role (e.g. "programmer", "undergrad", "phd", etc.) in your organization.
+Team member's general role (options include: "programmer", "undergrad", "grad", "postdoc", "mascot") in your organization. Additional options can be added. 
 
-See the [[role component | Components#role]].
 
 **`description`**
 
