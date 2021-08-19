@@ -1,10 +1,6 @@
 ## Team Members
 
-[`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
-
-Where your team member bios go.
-Each file will automatically generate its own page according to its filename.
-For example, a file with the name `tim-member.md` will generate a page at `yoursite.com/members/tim-member`.
+Navigate to the [`/_members`](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/tree/main/_members) folder in this repository and add a new file to create your bio. You should use the below example or the example of another member in the lab. You should name your file with the file with your name (e.g., `easton-white.md`) which will then generate a webpage at `https://quantmarineecolab.github.io/members/easton-white.html`.
 
 
 
