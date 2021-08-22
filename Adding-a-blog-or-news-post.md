@@ -2,7 +2,7 @@
 
 The first time you want to contribute to the website, you will be asked to "fork" the repository (you won't need to do this again). This fork is a personal copy of the website into your own Github account. 
 
-Head to `/_posts` folder to add a new blog post. Name your post files in the format `YYYY-MM-DD-your-post-title.md`, and pages will be generated at urls in the format `yoursite.com/YYYY/MM/DD/your-post-title`. Use the template below or an example blog post from those already published in the [`/posts` folder](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/tree/main/_posts). Once you have finished your changes, head to the [pull request tab](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/pulls) and click the `new pull request` button. You will then be able to request your changes be included in the main website's repo. This pull request notifies Easton of the request. 
+Head to `/_posts` folder to add a new blog post. Name your post files in the format `YYYY-MM-DD-your-post-title.md`, and pages will be generated at urls in the format `yoursite.com/YYYY/MM/DD/your-post-title`. Use the template below or an example blog post from those already published in the [`/posts` folder](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/tree/main/_posts). Once you have finished your changes, head to the [pull request tab](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/pulls) and click the `new pull request` button. Be sure to make a pull request on the main website repository as opposed to your forked version. You will then be able to request your changes be included in the main website's repo. This pull request notifies Easton of the request. 
 
 
 
