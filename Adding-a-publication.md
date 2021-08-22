@@ -3,7 +3,7 @@ Each paper published by a member of the team should be included on the Publicati
 The first time you want to contribute to the website, you will be asked to "fork" the repository (you won't need to do this again). This fork is a personal copy of the website into your own Github account.
 
 
-Within the `_data/` folder there is a file named `sources.yaml`. Here you will find information on each publication. This information automatically generates the `citations.yaml` file which population the Publications page of the website. To add a publication, add an entry to the `sources.yaml` file using the template below. The order of entries in the file does matter. Once you have finished your changes, head to the pull request tab and click the new pull request button. You will then be able to request your changes be included in the main website's repo. This pull request notifies Easton of the request.
+Within the `_data/` folder there is a file named `sources.yaml`. Here you will find information on each publication. This information automatically generates the `citations.yaml` file which population the Publications page of the website. To add a publication, add an entry to the `sources.yaml` file using the template below. The order of entries in the file does matter. Once you have finished your changes, head to the [pull request tab](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/pulls) and click the `new pull request` button. Be sure to make a pull request on the main website repository as opposed to your forked version.You will then be able to request your changes be included in the main website's repo. This pull request notifies Easton of the request.
 
 
 _Example:_
