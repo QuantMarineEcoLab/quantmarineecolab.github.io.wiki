@@ -2,8 +2,7 @@
 
 Navigate to the [`/_members`](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/tree/main/_members) folder in this repository and add a new file to create your bio. The first time you want to contribute to the website, you will be asked to "fork" the repository (you won't need to do this again). This fork is a personal copy of the website into your own Github account. You can then make edits or add files in your forked version of the repository. Once you have finished your changes, head to the [pull request tab](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/pulls) and click the `new pull request` button. Be sure to make a pull request on the main website repository as opposed to your forked version. You will then be able to request your changes be included in the main website's repo. This pull request notifies Easton of the request. 
 
-
-In terms of profile page specifics, you should use the below example or the example of another member in the lab. You should name your file with the file with your name (e.g., `easton-white.md`) which will then generate a webpage at `https://quantmarineecolab.github.io/members/easton-white.html`.
+In terms of profile page specifics, you should use the below example or the example of another member in the lab. You should name your file with the file with your name (e.g., `easton-white.md`) which will then generate a webpage at `https://quantmarineecolab.github.io/members/easton-white.html`. You will also want to add an profile picture in the [`/images`](https://github.com/QuantMarineEcoLab/quantmarineecolab.github.io/tree/main/images) folder.
 
 
 
@@ -41,7 +40,7 @@ Url to a portrait photo of the team member.
 
 **`role`**
 
-Team member's general role (options include: "programmer", "undergrad", "grad", "postdoc", "mascot") in your organization. Additional options can be added. 
+Team member's general role (options include: "researcher", "undergrad", "grad", "postdoc", "mascot") in your organization. Additional options can be added. 
 
 **`group`**
 
