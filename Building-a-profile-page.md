@@ -40,11 +40,11 @@ Url to a portrait photo of the team member.
 
 **`role`**
 
-Team member's general role (options include: "researcher", "undergrad", "grad", "postdoc", "mascot") in your organization. Additional options can be added. 
+Team member's general role (only options include: "researcher", "undergrad", "grad", "postdoc", "mascot") in your organization. Additional options can be added. 
 
 **`group`**
 
-Team member's current role (options include: "current", "alumni") in your organization.
+Team member's current role (only options include: "current", "alumni") in your organization.
 
 **`description`**
 
